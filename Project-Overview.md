@@ -18,7 +18,6 @@ The motivation for this project is to apply embedded Linux concepts to a practic
 <img width="1030" height="756" alt="image" src="https://github.com/user-attachments/assets/136cd18c-5403-4da7-b321-c491c66c0970" />
 
 ## **Target Build System**
-Buildroot
 Buildroot is selected as the build system for the project to create the embedded Linux image for the SAM9X75 Curiosity Board.
 The project will extend the existing Microchip Buildroot configuration to include:
 * The hello_egt monitoring application 
