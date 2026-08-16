@@ -89,3 +89,6 @@ Responsibilities include:
 
 ## **Schedule page**
 The project schedule is maintained in the GitHub Projects page: https://github.com/users/naveenv08/projects/2
+
+## Student Video Demos
+- [Naveen Final Project Video](https://github.com/naveenv08/final-project-naveenv08/wiki/Naveen-Final-Project-Video)
