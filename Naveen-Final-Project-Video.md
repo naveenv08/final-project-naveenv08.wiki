@@ -4,7 +4,7 @@ This page provides an overview of my contribution to the Motion Detection and Mo
 
 # Video Outline
 
-See <TODO: insert link to video>
+See <TODO>
 
 The video demonstrates:
 
