@@ -63,7 +63,7 @@ The following topics are additional areas that will be explored and implemented 
 
 ## **Source Code Organization**
 The project source code and Buildroot integration are maintained in the final project repository:
-Project Repository: (https://github.com/naveenv08/final-project-naveenv08)
+Project Repository: https://github.com/naveenv08/final-project-naveenv08
 
 The repository will contain the project source code and Buildroot integration.
 Buildroot Integration
@@ -88,7 +88,7 @@ Responsibilities include:
 * Project documentation
 
 ## **Schedule page**
-The project schedule is maintained in the GitHub Projects page: (https://github.com/users/naveenv08/projects/2)
+The project schedule is maintained in the GitHub Projects page: https://github.com/users/naveenv08/projects/2
 
 ## Student Video Demos
 - [Naveen Final Project Video](https://github.com/naveenv08/final-project-naveenv08/wiki/Naveen-Final-Project-Video)
