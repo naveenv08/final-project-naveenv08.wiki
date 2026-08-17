@@ -4,7 +4,7 @@ This page provides an overview of my contribution to the Motion Detection and Mo
 
 # Video Outline
 
-See <TODO>
+See [Final Project Demo Video](https://drive.google.com/file/d/1NARrL9svEz_cx_U7Szw7aDJMeWqaSBzf/view?usp=drivesdk)
 
 The video demonstrates:
 
